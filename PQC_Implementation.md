@@ -13,3 +13,4 @@ This section aggregates **publicly available** tools that help organizations **i
 | [openssh](https://github.com/open-quantum-safe/openssh) | Open Quantum Safe | Open Source | Yes | Yes | Yes | Yes | Falcon | SPHINCS+ | Yes | Yes | |
 | [crystals-kyber-js](https://github.com/dajiaji/crystals-kyber-js) | | Open Source | Yes | No | Yes | No | No | No | No | No | Javascript |
 | [QPKI](https://qpki.io) |  | Free | Yes | Yes | Yes | Yes | No | Yes | Yes | CLI | Pure Go X.509 PKI: CA, certs, CRL, OCSP, TSA, CMS. PQ & Hybrid certs (Catalyst, Composite). Includes QLab: 11 hands-on PQC labs. |
+| [qSentry / TSF](https://www.quintessencelabs.com/products) | QuintessenceLabs | Commercial | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | full range of quantum-safe solutions as part of the Trusted Security Foundation |
