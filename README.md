@@ -1,7 +1,7 @@
 # Post-quantum cryptography (PQC) Transition Tools Index
 
 This site aggregates information about various tools designed to assist organizations in their transition to Post-Quantum Cryptography (PQC). 
-The information provided here is either publicly available or has been supplied by the tool owners. This index is not affiliated with any vendor and is offered “as is” to facilitate research by PQC transition teams.
+The information provided here is either publicly available or has been supplied by the tool owners. The maintainers do not verify, validate or endorse the relevance, quality or security of the tools. This index is not affiliated with any vendor and is offered “as is” to facilitate research by PQC transition teams.
 
 
 ## Index
