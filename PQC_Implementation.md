@@ -9,9 +9,11 @@ This section aggregates **publicly available** tools that help organizations **i
 | Tool Name   | Vendor   | License   | PQC Encryption | PQC Digital Signatures | ML-KEM | ML-DSA | FN-DSA | SLH-DSA | Key Management | API Support | Comments |
 |------------|---------|-----------|---------------|----------------------|-------|-----------|--------|---------|---------------|------------|----------|
 | [AnkaSecure](https://ankatech.co) | ANKA Tech | Commercial | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | |
+| [DigiCert ONE](https://digicert.com) | DigiCert | Commercial | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | |
+| [TrustCore SDK](https://github.com/digicert/trustcore) | DigiCert | Open Source and Commercial | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | |
 | [ExeQuantum](https://www.exequantum.com) | ExeQuantum | Commercial | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | ISO compliant and peer-reviewed |
 | [openssh](https://github.com/open-quantum-safe/openssh) | Open Quantum Safe | Open Source | Yes | Yes | Yes | Yes | Falcon | SPHINCS+ | Yes | Yes | |
 | [crystals-kyber-js](https://github.com/dajiaji/crystals-kyber-js) | | Open Source | Yes | No | Yes | No | No | No | No | No | Javascript |
 | [QPKI](https://qpki.io) |  | Free | Yes | Yes | Yes | Yes | No | Yes | Yes | CLI | Pure Go X.509 PKI: CA, certs, CRL, OCSP, TSA, CMS. PQ & Hybrid certs (Catalyst, Composite). Includes QLab: 11 hands-on PQC labs. |
 | [EJBCA](https://www.keyfactor.com/products/ejbca-enterprise/) | Keyfactor | Commercial/Open Source | No | Yes | Yes | Yes | No | Yes | No | REST, ACME, CMP, EST, SCEP, OCSP | Open Source edition and free PQC tutorials and PQCLab. Enterprise edition Common Criteria certified. On-premise container and appliance, Cloud and SaaS. |
-
+| [qSentry / TSF](https://www.quintessencelabs.com/products) | QuintessenceLabs | Commercial | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | full range of quantum-safe solutions as part of the Trusted Security Foundation |
